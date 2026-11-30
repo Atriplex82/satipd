@@ -1,0 +1,14 @@
+[Unit]
+Description=IPTV to SAT>IP converter
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/satipd --wait-for-network
+DynamicUser=yes
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target

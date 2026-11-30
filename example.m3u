@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1,(01) Example multicast channel
+rtp://239.255.42.1:10000
+
+#EXTINF:-1,(02) Example source-specific multicast channel
+rtp://192.0.2.10@232.42.0.2:10000
