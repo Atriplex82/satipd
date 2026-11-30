@@ -1,6 +1,6 @@
 # IPTV to SAT>IP converter
 
-`satipd` runs on Linux and exposes IPv4 RTP/MPEG-TS multicast streams as SAT>IP channels. It maps each channel to synthetic DVB-C, DVB-T and DVB-S/S2 tuning frequencies and forwards RTP/RTCP over unicast UDP or interleaved RTSP/TCP. The host needs network access to the multicast streams.
+`satipd` runs on Linux and exposes IPv4 RTP/MPEG-TS multicast streams as SAT>IP channels. It maps each channel to synthetic DVB-C, DVB-T and DVB-S/S2 tuning frequencies and forwards RTP/RTCP over unicast UDP or interleaved RTSP/TCP. The host needs network access to the multicast streams. Created by AI
 
 ## Build and run
 
